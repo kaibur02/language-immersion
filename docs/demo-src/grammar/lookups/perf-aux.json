@@ -1,0 +1,66 @@
+{
+ "english": "have",
+ "mode_hint": "single",
+ "lemma": "biti",
+ "upos": "AUX",
+ "confidence": 1.0,
+ "low_conf": false,
+ "debug": {
+  "msd": "Var1s",
+  "feats": {
+   "Mood": "Ind",
+   "Number": "Sing",
+   "Person": "1",
+   "Tense": "Pres",
+   "VerbForm": "Fin"
+  },
+  "lemma": "biti",
+  "probs": [
+   [
+    "Var1s",
+    0.9999884001551482
+   ],
+   [
+    "Agpmsvn",
+    6.676533782576344e-06
+   ],
+   [
+    "Agpmsnn",
+    4.197961112652362e-06
+   ],
+   [
+    "Agpmsann",
+    7.253499565148117e-07
+   ]
+  ],
+  "clause": [
+   "Juče",
+   "sam",
+   "pisao",
+   "pismo"
+  ],
+  "construction": "perfect",
+  "tags": [
+   [
+    "Juče",
+    "Rgp"
+   ],
+   [
+    "sam",
+    "Var1s"
+   ],
+   [
+    "pisao",
+    "Vmp-sm"
+   ],
+   [
+    "pismo",
+    "Ncnsa"
+   ],
+   [
+    ".",
+    "Z"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+[
+ {
+  "scene": "lookup",
+  "cmd": "immersion lookup \"Juče sam pisao pismo prijatelju.\" pisao | jq '{english, lemma, upos, construction: .debug.construction}'",
+  "out": "\u001b[1;39m{\u001b[0m\n  \u001b[1;34m\"english\"\u001b[0m\u001b[1;39m:\u001b[0m \u001b[0;32m\"written\"\u001b[0m\u001b[1;39m,\u001b[0m\n  \u001b[1;34m\"lemma\"\u001b[0m\u001b[1;39m:\u001b[0m \u001b[0;32m\"pisati\"\u001b[0m\u001b[1;39m,\u001b[0m\n  \u001b[1;34m\"upos\"\u001b[0m\u001b[1;39m:\u001b[0m \u001b[0;32m\"VERB\"\u001b[0m\u001b[1;39m,\u001b[0m\n  \u001b[1;34m\"construction\"\u001b[0m\u001b[1;39m:\u001b[0m \u001b[0;32m\"perfect\"\u001b[0m\n\u001b[1;39m}\u001b[0m\n"
+ },
+ {
+  "scene": "words",
+  "cmd": "immersion lookup \"Vidim kuće.\" kuće | jq -r '\"kuće → \\(.english)\"'",
+  "out": "kuće → houses\n"
+ },
+ {
+  "scene": "words",
+  "cmd": "immersion lookup \"Ovo je najlepši grad.\" najlepši | jq -r '\"najlepši → \\(.english)\"'",
+  "out": "najlepši → most beautiful\n"
+ },
+ {
+  "scene": "words",
+  "cmd": "immersion lookup \"Idem prekosutra.\" prekosutra | jq -r '\"prekosutra → \\(.english)\"'",
+  "out": "prekosutra → day after tomorrow\n"
+ },
+ {
+  "scene": "words",
+  "cmd": "immersion lookup \"Pisaću ti sutra.\" Pisaću | jq -r '\"Pisaću → \\(.english)\"'",
+  "out": "Pisaću → Will write\n"
+ }
+]

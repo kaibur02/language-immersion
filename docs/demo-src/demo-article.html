@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beograd na dve reke</title>
+<!-- Demo fixture for the README recording. Only Serbian text lives here: every English
+     word in the recording is drawn by the real extension + daemon. The cursor and the
+     keycap badge exist only so the GIF is readable (headless captures show no pointer). -->
+<style>
+  :root {
+    --paper: #f7f4ee;
+    --ink: #1b1c1f;
+    --soft: #55565c;
+    --muted: #8a8a90;
+    --rule: #e2ddd2;
+    --accent: #b4232f;
+    --quote-bg: #efe9de;
+    --cyr-bg: #1f2430;
+    --cyr-ink: #eef0f4;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; }
+  body { background: var(--paper); color: var(--ink); font-family: "Noto Serif", Georgia, serif;
+         -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+  .mast { height: 50px; display: flex; align-items: center; justify-content: space-between;
+          padding: 0 44px; border-bottom: 1px solid var(--rule);
+          font-family: "Adwaita Sans", "Noto Sans", sans-serif; font-size: 12.5px; color: var(--muted);
+          letter-spacing: .02em; }
+  .brand { font-family: "Noto Serif Display", serif; font-weight: 700; font-size: 21px; color: var(--ink);
+           letter-spacing: -.01em; }
+  .brand span { color: var(--accent); }
+  .nav { display: flex; gap: 20px; }
+  .nav b { color: var(--ink); font-weight: 600; }
+
+  main { padding: 20px 44px 0; }
+  .kicker { font-family: "Adwaita Sans", "Noto Sans", sans-serif; font-size: 11.5px; font-weight: 700;
+            letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+  h1 { font-family: "Noto Serif Display", serif; font-weight: 700; font-size: 46px; line-height: 1.05;
+       letter-spacing: -.015em; margin: 0 0 32px; }
+  .standfirst { font-size: 19px; line-height: 1.5; color: var(--soft); margin: 0 0 12px; max-width: 640px; }
+  .byline { font-family: "Adwaita Sans", "Noto Sans", sans-serif; font-size: 12.5px; color: var(--muted);
+            padding-bottom: 16px; border-bottom: 1px solid var(--rule); margin-bottom: 30px; }
+  .byline b { color: var(--ink); font-weight: 600; }
+
+  .cols { display: grid; grid-template-columns: 1fr 236px; gap: 34px; }
+  .body p { font-size: 17.5px; line-height: 1.68; margin: 0 0 26px; }
+  .more { font-family: "Adwaita Sans", "Noto Sans", sans-serif; font-size: 13.5px; color: var(--muted);
+          margin-top: 2px; }
+  .more a { color: var(--accent); text-decoration: none; font-weight: 600;
+            border-bottom: 1px solid rgba(180,35,47,.35); }
+
+  aside { display: flex; flex-direction: column; gap: 14px; }
+  .quote { background: var(--quote-bg); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0;
+           padding: 14px 16px 12px; }
+  .quote p { font-family: "Noto Serif Display", serif; font-style: italic; font-size: 20px; line-height: 1.3;
+             margin: 0 0 8px; }
+  .quote cite { font-family: "Adwaita Sans", "Noto Sans", sans-serif; font-style: normal; font-size: 12px;
+                color: var(--muted); }
+  .cyr { background: var(--cyr-bg); color: var(--cyr-ink); border-radius: 6px; padding: 12px 16px 13px; }
+  .cyr .tag { font-family: "Adwaita Sans", "Noto Sans", sans-serif; font-size: 10.5px; font-weight: 700;
+              letter-spacing: .16em; color: #9aa3b5; margin-bottom: 4px; }
+  .cyr p { font-size: 16.5px; line-height: 1.5; margin: 0; }
+
+  /* --- demo-only chrome: pointer + key indicator ---------------------------------- */
+  #cursor[popover] { position: fixed; inset: auto; left: 0; top: 0; margin: 0; padding: 0; border: 0;
+                     background: transparent; overflow: visible; pointer-events: none; width: 24px; height: 34px;
+                     transform: translate(-100px, -100px); will-change: transform; }
+  #cursor svg { display: block; filter: drop-shadow(0 1.5px 2px rgba(0,0,0,.35)); }
+
+  .keyhint { position: fixed; right: 22px; bottom: 20px; z-index: 50; display: flex; align-items: center; gap: 10px;
+             font-family: "Adwaita Sans", "Noto Sans", sans-serif; pointer-events: none; }
+  .keyhint .hold { font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+                   color: var(--muted); transition: color .15s; }
+  .key { min-width: 92px; height: 38px; padding: 0 14px; border-radius: 9px; display: flex; align-items: center;
+         justify-content: center; gap: 7px; font-size: 14px; font-weight: 600; color: #3a3b40;
+         background: linear-gradient(#ffffff, #f1efea); border: 1px solid #d4cfc4;
+         box-shadow: 0 3px 0 #cfc9bd, 0 4px 10px rgba(0,0,0,.08);
+         transform: translateY(0); transition: transform .09s, box-shadow .09s, background .15s, color .15s, border-color .15s; }
+  .key .sym { font-size: 15px; opacity: .7; }
+  .keyhint.on .key { transform: translateY(3px); color: #fff; border-color: #9c1d28;
+                     background: linear-gradient(#c62a37, #a91f2b);
+                     box-shadow: 0 0 0 #8e1a24, 0 0 0 5px rgba(180,35,47,.16), 0 4px 14px rgba(180,35,47,.35); }
+  .keyhint.on .hold { color: var(--accent); }
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="brand">Gradski <span>list</span></div>
+  <nav class="nav"><b>Grad</b><span>Kultura</span><span>Putovanja</span><span>Hrana</span></nav>
+</header>
+
+<main>
+  <div class="kicker">Reportaža · Beograd</div>
+  <h1 id="title">Beograd na dve reke</h1>
+  <p class="standfirst" id="standfirst">Sa Kalemegdana se pruža najlepši pogled u gradu.</p>
+  <div class="byline">Tekst: <b>Redakcija</b> &nbsp;·&nbsp; 23. novembar 2026. &nbsp;·&nbsp; 4 min čitanja</div>
+
+  <div class="cols">
+    <div class="body">
+      <p id="p1">Na obali su nikle nove kuće, a ljudi do kasno sede u baštama i pričaju. Prošle nedelje smo videli Beograd iz novog ugla. Grad je danas veći i glasniji nego pre deset godina, ali stari Dorćol je ostao isti.</p>
+      <p id="p2">Juče sam pisao o Savamali, a pisaću i o Zemunu.</p>
+      <p id="p3">Na koncert na Ušću doći ću prekosutra, a posle ćemo šetati pored reke sve do Brankovog mosta.</p>
+      <div class="more">Pročitajte i: <a href="#">Vodič kroz beogradske kafane</a> →</div>
+    </div>
+    <aside>
+      <blockquote class="quote" style="margin:0">
+        <p id="quote">„Ovde niko ne žuri. Kafa traje sat vremena.“</p>
+        <cite>— konobar sa Dorćola</cite>
+      </blockquote>
+      <div class="cyr">
+        <div class="tag">ЋИРИЛИЦА</div>
+        <p id="cyr">На брду изнад реке стоји стара кућа.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<div class="keyhint" id="keyhint"><span class="hold">hold</span><div class="key"><span class="sym">⌥</span>Left Alt</div></div>
+
+<div id="cursor" popover="manual" aria-hidden="true">
+  <svg width="24" height="34" viewBox="0 0 24 34">
+    <path d="M2.5 2.5 L2.5 26.2 L8.1 20.9 L12.4 30.6 L16.6 28.8 L12.4 19.3 L19.9 19.3 Z"
+          fill="#111" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/>
+  </svg>
+</div>
+
+<script>
+  // Pointer: an arrow whose tip sits exactly on the mouse position. It lives in the top
+  // layer (popover) and is re-raised whenever something else enters the top layer, so it
+  // stays above the extension's translation layer, just like a real cursor would.
+  const cur = document.getElementById("cursor");
+  cur.showPopover();
+  const TIP = 2.5;
+  addEventListener("pointermove", e => {
+    cur.style.transform = `translate(${e.clientX - TIP}px, ${e.clientY - TIP}px)`;
+  }, { passive: true });
+  new MutationObserver(recs => {
+    if (recs.some(r => [...r.addedNodes].some(n => n !== cur))) { cur.hidePopover(); cur.showPopover(); }
+  }).observe(document.documentElement, { childList: true });
+
+  // Key indicator for Left Alt (the extension also sees the key; we never cancel it).
+  const hint = document.getElementById("keyhint");
+  addEventListener("keydown", e => { if (e.code === "AltLeft") hint.classList.add("on"); }, true);
+  addEventListener("keyup", e => { if (e.code === "AltLeft") hint.classList.remove("on"); }, true);
+  addEventListener("blur", () => hint.classList.remove("on"));
+</script>
+</body>
+</html>

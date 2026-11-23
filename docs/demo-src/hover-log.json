@@ -1,0 +1,212 @@
+{
+  "note": "English read back from the extension's own shadow layer (CDP DOM, pierce) while each word was hovered with Left Alt held, during the recording. plate = the label's backing box (CSS px); glyphBoxesTouched = other words whose glyph box the plate touches; covers = those of them with real ink under the plate on the idle page (must be empty).",
+  "browser": "Chromium (headless) + extension/dist/chromium + immersion daemon via native messaging",
+  "hovers": [
+    {
+      "word": "pogled",
+      "feature": "noun, in place",
+      "sentenceEl": "#standfirst",
+      "shown": [
+        {
+          "english": "view",
+          "mode": "in_place",
+          "plate": {
+            "left": 355.78125,
+            "top": 173.296875,
+            "right": 417.359375,
+            "bottom": 199.296875
+          },
+          "glyphBoxesTouched": [],
+          "covers": []
+        }
+      ]
+    },
+    {
+      "word": "najlepši",
+      "feature": "superlative",
+      "sentenceEl": "#standfirst",
+      "shown": [
+        {
+          "english": "most beautiful",
+          "mode": "above",
+          "plate": {
+            "left": 247.109375,
+            "top": 145.046875,
+            "right": 384.5625,
+            "bottom": 171.046875
+          },
+          "glyphBoxesTouched": [
+            "dve"
+          ],
+          "covers": []
+        }
+      ]
+    },
+    {
+      "word": "kuće",
+      "feature": "plural noun",
+      "sentenceEl": "#p1",
+      "shown": [
+        {
+          "english": "houses",
+          "mode": "above",
+          "plate": {
+            "left": 221.390625,
+            "top": 249.09375,
+            "right": 284.875,
+            "bottom": 273.09375
+          },
+          "glyphBoxesTouched": [],
+          "covers": []
+        }
+      ]
+    },
+    {
+      "word": "videli",
+      "feature": "perfect tense",
+      "sentenceEl": "#p1",
+      "shown": [
+        {
+          "english": "seen",
+          "mode": "in_place",
+          "plate": {
+            "left": 272.390625,
+            "top": 306.1875,
+            "right": 320.265625,
+            "bottom": 330.1875
+          },
+          "glyphBoxesTouched": [],
+          "covers": []
+        }
+      ]
+    },
+    {
+      "word": "glasniji",
+      "feature": "comparative",
+      "sentenceEl": "#p1",
+      "shown": [
+        {
+          "english": "louder",
+          "mode": "in_place",
+          "plate": {
+            "left": 165.234375,
+            "top": 335.578125,
+            "right": 226.578125,
+            "bottom": 359.578125
+          },
+          "glyphBoxesTouched": [],
+          "covers": []
+        }
+      ]
+    },
+    {
+      "word": "pisaću",
+      "feature": "synthetic future",
+      "sentenceEl": "#p2",
+      "shown": [
+        {
+          "english": "will write",
+          "mode": "above",
+          "plate": {
+            "left": 269.828125,
+            "top": 392.65625,
+            "right": 356.375,
+            "bottom": 416.65625
+          },
+          "glyphBoxesTouched": [],
+          "covers": []
+        }
+      ]
+    },
+    {
+      "word": "prekosutra",
+      "feature": "multi-word gloss",
+      "sentenceEl": "#p3",
+      "shown": [
+        {
+          "english": "day after tomorrow",
+          "mode": "above",
+          "plate": {
+            "left": 234.90625,
+            "top": 448.046875,
+            "right": 404.78125,
+            "bottom": 472.046875
+          },
+          "glyphBoxesTouched": [],
+          "covers": []
+        }
+      ]
+    },
+    {
+      "word": "кућа",
+      "feature": "Cyrillic",
+      "sentenceEl": "#cyr",
+      "shown": [
+        {
+          "english": "house",
+          "mode": "in_place",
+          "plate": {
+            "left": 713.125,
+            "top": 476.546875,
+            "right": 753.609375,
+            "bottom": 499.546875
+          },
+          "glyphBoxesTouched": [],
+          "covers": []
+        }
+      ]
+    }
+  ],
+  "frames": 319,
+  "duration_s": 16.83,
+  "marks": [
+    {
+      "t": 0,
+      "label": "start"
+    },
+    {
+      "t": 1.65,
+      "label": "on pogled"
+    },
+    {
+      "t": 2.03,
+      "label": "alt down"
+    },
+    {
+      "t": 3.78,
+      "label": "on najlepši"
+    },
+    {
+      "t": 5.33,
+      "label": "on kuće"
+    },
+    {
+      "t": 6.88,
+      "label": "on videli"
+    },
+    {
+      "t": 8.43,
+      "label": "on glasniji"
+    },
+    {
+      "t": 10,
+      "label": "on pisaću"
+    },
+    {
+      "t": 11.55,
+      "label": "on prekosutra"
+    },
+    {
+      "t": 13.4,
+      "label": "on кућа"
+    },
+    {
+      "t": 14.77,
+      "label": "alt up"
+    },
+    {
+      "t": 16.83,
+      "label": "end"
+    }
+  ]
+}

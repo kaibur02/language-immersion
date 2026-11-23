@@ -1,0 +1,10 @@
+Installing language immersion
+  • files -> ~/.local/share/language-immersion
+  • commands -> ~/.local/bin/immersion, ~/.local/bin/immersion-nm-host
+  • native messaging host -> Firefox + chromium, google-chrome, google-chrome-beta, google-chrome-unstable, BraveSoftware/Brave-Browser, BraveSoftware/Brave-Browser-Beta, vivaldi, microsoft-edge
+  • Chromium: extension added to --load-extension (restart Chromium / web apps)
+  • Firefox: Alt no longer opens the menu bar (after a Firefox restart)
+  • services enabled: immersion.service, immersion-overlay.service
+  • wrote ~/.config/hypr/language-immersion.lua (hold key: ALT_L)
+
+Done. Hold Left Alt over a Serbian word. Check with:  immersion doctor

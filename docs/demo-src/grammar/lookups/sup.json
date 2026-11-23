@@ -1,0 +1,61 @@
+{
+ "english": "most beautiful",
+ "mode_hint": "multi",
+ "lemma": "lep",
+ "upos": "ADJ",
+ "confidence": 1.0,
+ "low_conf": false,
+ "debug": {
+  "msd": "Agsfsny",
+  "feats": {
+   "Case": "Nom",
+   "Definite": "Def",
+   "Degree": "Sup",
+   "Gender": "Fem",
+   "Number": "Sing"
+  },
+  "lemma": "lep",
+  "probs": [
+   [
+    "Agsfsny",
+    0.9778687379214617
+   ],
+   [
+    "Agsnpay",
+    0.007597167239934028
+   ],
+   [
+    "Agsfsvy",
+    0.0071978001615771465
+   ],
+   [
+    "Agsnpvy",
+    0.0071978001615771465
+   ]
+  ],
+  "clause": [
+   "Ona",
+   "je",
+   "najlepša"
+  ],
+  "source": "curated",
+  "tags": [
+   [
+    "Ona",
+    "Pp3fsn"
+   ],
+   [
+    "je",
+    "Var3s"
+   ],
+   [
+    "najlepša",
+    "Agsfsny"
+   ],
+   [
+    ".",
+    "Z"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 684" width="880" height="684" font-family="Inter, 'Adwaita Sans', system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>Language immersion — architecture</title>
+  <defs>
+    <style>
+      .bg { fill: #14161b; }
+      .box { fill: #1a1d23; stroke: #2c313b; stroke-width: 1; }
+      .daemon { fill: #1c1f26; stroke: #3a3f4a; stroke-width: 1.2; }
+      .chip { fill: #22262e; stroke: #313642; stroke-width: 1; }
+      .t { fill: #ece9e2; font-size: 15px; font-weight: 650; }
+      .t-big { fill: #ece9e2; font-size: 18px; font-weight: 650; }
+      .s { fill: #8d939e; font-size: 12px; }
+      .m { fill: #6f7682; font-size: 11px; font-family: 'JetBrains Mono', 'JetBrainsMono NF', ui-monospace, 'SFMono-Regular', Menlo, monospace; }
+      .lane { fill: #5f6570; font-size: 10.5px; font-weight: 650; letter-spacing: 1.4px; }
+      .lbl { fill: #c9c6bf; font-size: 11.5px; font-weight: 600; }
+      .warm { fill: #e8b04b; } .cool { fill: #6cb8e6; } .neu { fill: #9aa0ab; }
+      .w-ln { stroke: #e8b04b; } .c-ln { stroke: #6cb8e6; } .n-ln { stroke: #7d8390; }
+      .ln { fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <marker id="aw" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L9,5 L1,9 z" fill="#e8b04b"/></marker>
+    <marker id="ac" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L9,5 L1,9 z" fill="#6cb8e6"/></marker>
+    <marker id="an" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L9,5 L1,9 z" fill="#7d8390"/></marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="880" height="684"/>
+
+  <!-- header -->
+  <text x="40" y="52" class="lane" fill="#6cb8e6" style="fill:#6cb8e6">ARCHITECTURE</text>
+  <text x="40" y="82" style="fill:#ece9e2;font-size:26px;font-weight:650;letter-spacing:-0.3px">How it works</text>
+  <text x="40" y="108" class="s" style="font-size:13.5px">One local daemon does the language work.</text>
+  <text x="40" y="126" class="s" style="font-size:13.5px">Browsers and desktop apps only find the word and draw the English.</text>
+
+  <g transform="translate(0 16)">
+  <!-- ===== row 1: the hold key ===== -->
+  <text x="40" y="150" class="lane">HOLD KEY</text>
+  <!-- keycap -->
+  <g>
+    <rect x="40" y="160" width="126" height="62" rx="11" fill="#0f1115" stroke="#3a3f4a"/>
+    <rect x="46" y="164" width="114" height="50" rx="8" fill="#262a33" stroke="#3f4550"/>
+    <text x="103" y="194" text-anchor="middle" style="fill:#ece9e2;font-size:15px;font-weight:650">Left Alt</text>
+  </g>
+  <path class="ln n-ln" d="M172 191 H226" marker-end="url(#an)"/>
+  <text x="199" y="182" text-anchor="middle" class="s" style="font-size:11px">hold</text>
+
+  <rect class="box" x="232" y="160" width="250" height="62" rx="11"/>
+  <text x="250" y="186" class="t">Hyprland <tspan class="s" style="font-weight:400;font-size:12px" dx="4">global shortcut</tspan></text>
+  <text x="250" y="206" class="m">language-immersion:hold</text>
+
+  <path class="ln n-ln" d="M488 191 H534" marker-end="url(#an)"/>
+
+  <rect class="box" x="540" y="160" width="280" height="62" rx="11"/>
+  <text x="558" y="186" class="t">Quickshell overlay</text>
+  <text x="558" y="206" class="s">click-through layer above all windows</text>
+
+  <!-- overlay <-> daemon -->
+  <path class="ln n-ln" d="M598 224 V284" marker-end="url(#an)"/>
+  <path class="ln w-ln" d="M624 284 V226" marker-end="url(#aw)"/>
+  <text x="640" y="246" class="lbl">socket</text>
+  <text x="640" y="264" class="s" style="font-size:11px"><tspan class="neu">↓ hold</tspan><tspan dx="8" class="warm">↑ English + position</tspan></text>
+
+  <!-- ===== row 2: the daemon ===== -->
+  <rect class="daemon" x="40" y="290" width="780" height="148" rx="14"/>
+  <rect x="40" y="290" width="4" height="148" rx="2" fill="#e8b04b" opacity="0.85"/>
+  <text x="66" y="322" class="t-big">immersion daemon</text>
+  <text x="796" y="321" text-anchor="end" class="m" style="font-size:11px">systemd user service · $XDG_RUNTIME_DIR/language-immersion/daemon.sock</text>
+
+  <!-- pipeline chips -->
+  <g>
+    <rect class="chip" x="66" y="344" width="226" height="68" rx="10"/>
+    <text x="84" y="370" class="t" style="font-size:14px">Lexicon</text>
+    <text x="84" y="391" class="s">1.8 M Serbian word forms</text>
+    <text x="84" y="405" class="s" style="font-size:10.5px;fill:#6f7682">Cyrillic read via transliteration</text>
+
+    <text x="304" y="383" text-anchor="middle" style="fill:#5f6570;font-size:18px">›</text>
+
+    <rect class="chip" x="316" y="344" width="226" height="68" rx="10"/>
+    <text x="334" y="370" class="t" style="font-size:14px">Tagger</text>
+    <text x="334" y="391" class="s">reads the whole sentence</text>
+    <text x="334" y="405" class="s" style="font-size:10.5px;fill:#6f7682">part of speech, case, tense</text>
+
+    <text x="554" y="383" text-anchor="middle" style="fill:#5f6570;font-size:18px">›</text>
+
+    <rect class="chip" x="566" y="344" width="226" height="68" rx="10"/>
+    <text x="584" y="370" class="t" style="font-size:14px">Grammar</text>
+    <text x="584" y="391" class="s">picks the English form</text>
+    <text x="584" y="405" class="s" style="font-size:10.5px;fill:#6f7682">plural, perfect, future, degree</text>
+  </g>
+
+  <!-- ===== row 3: the two front ends ===== -->
+  <!-- daemon <-> extension -->
+  <path class="ln c-ln" d="M96 526 V444" marker-end="url(#ac)"/>
+  <path class="ln w-ln" d="M122 442 V524" marker-end="url(#aw)"/>
+  <text x="138" y="472" class="lbl">native messaging</text>
+  <text x="138" y="489" class="s" style="font-size:11px"><tspan class="cool">↑ word + sentence</tspan><tspan dx="8" class="warm">↓ hold, English</tspan></text>
+  <text x="138" y="505" class="m" style="font-size:10.5px">immersion-nm-host</text>
+
+  <!-- apps -> daemon -->
+  <path class="ln c-ln" d="M598 526 V444" marker-end="url(#ac)"/>
+  <text x="614" y="472" class="lbl">AT-SPI</text>
+  <text x="614" y="489" class="s" style="font-size:11px"><tspan class="cool">↑ text + position under the pointer</tspan></text>
+
+  <text x="40" y="546" class="lane">BROWSERS</text>
+  <rect class="box" x="40" y="556" width="440" height="84" rx="11"/>
+  <text x="58" y="582" class="t">Firefox / Chromium extension</text>
+  <text x="58" y="602" class="s">finds the word under the pointer, draws the English in the page</text>
+  <text x="58" y="621" class="s" style="font-size:11px;fill:#6f7682">same font, size, colour · Left Alt also caught in-page</text>
+
+  <text x="540" y="546" class="lane">DESKTOP APPS</text>
+  <rect class="box" x="540" y="556" width="280" height="84" rx="11"/>
+  <text x="558" y="582" class="t">GTK / Qt apps</text>
+  <text x="558" y="602" class="s">expose their text over accessibility</text>
+  <text x="558" y="621" class="s" style="font-size:11px;fill:#6f7682">Files, GNOME apps, …</text>
+
+  <!-- overlay draws over the apps -->
+  <path class="ln w-ln" d="M820 191 H846 V598 H826" stroke-dasharray="4 5" marker-end="url(#aw)"/>
+  <text transform="translate(860 394) rotate(90)" text-anchor="middle" class="warm" style="font-size:11px;font-weight:600">overlay draws English over the window</text>
+
+  </g>
+
+  <!-- offline badge -->
+  <g>
+    <rect x="652" y="44" width="168" height="34" rx="17" fill="rgba(232,176,75,0.10)" stroke="#e8b04b" stroke-opacity="0.55"/>
+    <rect x="670" y="59" width="12" height="9" rx="2" fill="#e8b04b"/>
+    <path d="M672.5 59 V56 a3.5 3.5 0 0 1 7 0 V59" fill="none" stroke="#e8b04b" stroke-width="1.6"/>
+    <text x="692" y="66" style="fill:#e8b04b;font-size:13px;font-weight:650">100 % offline</text>
+  </g>
+  <text x="820" y="96" text-anchor="end" class="s" style="font-size:11px;fill:#6f7682">no text leaves the machine · nothing is logged</text>
+</svg>

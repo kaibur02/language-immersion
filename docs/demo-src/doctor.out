@@ -1,0 +1,18 @@
+Language immersion — doctor
+ [32m✓[0m daemon running (v1.0.0, lexicon 2026-11-23T11:03:23)
+ [32m✓[0m desktop overlay connected
+ [32m✓[0m browser extension connected (1 browser(s))
+ [32m✓[0m AT-SPI desktop text provider
+ [32m✓[0m quickshell available
+ [32m✓[0m grim available
+ [32m✓[0m hyprctl available
+ [32m✓[0m hold key bound in Hyprland (ALT_L)
+ [32m✓[0m locale sr_RS.UTF-8@latin generated (needed for `immersion on`)
+ [33m![0m Latin catalogs for Cyrillic-only programs (coreutils, bash, sudo, ...)
+     Without them terminal messages mix Cyrillic into Serbian. Install once:
+     sudo ~/.local/share/language-immersion/system/install-latin-catalogs.sh
+ [32m✓[0m Firefox native-messaging host registered
+ [32m✓[0m Firefox add-on installed
+ [32m✓[0m installed lexicon data
+
+All good.

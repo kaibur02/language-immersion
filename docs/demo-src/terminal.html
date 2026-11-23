@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Install demo</title>
+<meta name="viewport" content="width=880">
+<!--
+  Terminal mock for the install walkthrough (docs/media/install.gif).
+  All text shown in the terminal comes from window.__DEMO, which
+  extension/tests/demo-install.mjs fills from make-install.out, doctor.out and
+  captured.json (real command output). The player only decides *when* it appears.
+-->
+<style>
+  :root {
+    --bg: #0d0e16;
+    --term: #1a1b26;
+    --term-edge: rgba(192, 202, 245, 0.08);
+    --title: #16161e;
+    --fg: #c0caf5;
+    --dim: #565f89;
+    --muted: #737aa2;
+    --blue: #7aa2f7;
+    --cyan: #7dcfff;
+    --green: #9ece6a;
+    --yellow: #e0af68;
+    --red: #f7768e;
+    --magenta: #bb9af7;
+    --mono: "JetBrainsMono Nerd Font", "JetBrains Mono", "Noto Sans Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 880px; height: 560px; overflow: hidden; }
+  body {
+    background:
+      radial-gradient(700px 420px at 12% -10%, rgba(122, 162, 247, 0.16), transparent 70%),
+      radial-gradient(640px 420px at 105% 110%, rgba(187, 154, 247, 0.14), transparent 70%),
+      var(--bg);
+    font-family: var(--mono);
+    color: var(--fg);
+    -webkit-font-smoothing: antialiased;
+  }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+
+  /* ---- title card ---- */
+  #card {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 0; text-align: center;
+  }
+  #card .eyebrow {
+    font-size: 13px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--muted);
+  }
+  #card h1 {
+    margin: 18px 0 22px; font-size: 44px; font-weight: 700; letter-spacing: -0.02em; color: #e3e8ff;
+  }
+  #card h1 em { font-style: normal; color: var(--blue); }
+  #card .cmds {
+    display: flex; gap: 14px; align-items: center; font-size: 15px; color: var(--muted);
+  }
+  #card .pill {
+    padding: 8px 14px; border-radius: 8px; background: rgba(26, 27, 38, 0.9);
+    border: 1px solid var(--term-edge); color: var(--fg);
+  }
+  #card .pill b { color: var(--magenta); font-weight: 400; margin-right: 8px; }
+  #card .note { margin-top: 26px; font-size: 12.5px; color: var(--dim); }
+
+  /* ---- terminal window ---- */
+  #win {
+    position: absolute; left: 14px; right: 14px; top: 16px; bottom: 16px;
+    background: var(--term); border-radius: 12px; overflow: hidden;
+    border: 1px solid var(--term-edge);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 2px 0 rgba(255, 255, 255, 0.02) inset;
+  }
+  #bar {
+    height: 36px; display: flex; align-items: center; padding: 0 14px;
+    background: var(--title); border-bottom: 1px solid rgba(192, 202, 245, 0.05);
+    font-size: 12px; color: var(--dim); position: relative;
+  }
+  #bar .dots { display: flex; gap: 8px; }
+  #bar .dots i { width: 11px; height: 11px; border-radius: 50%; display: block; background: #2a2c3d; }
+  #bar .dots i:nth-child(1) { background: #f7768e; opacity: 0.85; }
+  #bar .dots i:nth-child(2) { background: #e0af68; opacity: 0.85; }
+  #bar .dots i:nth-child(3) { background: #9ece6a; opacity: 0.85; }
+  #bar .name { position: absolute; left: 0; right: 0; text-align: center; pointer-events: none; }
+  #bar .step {
+    margin-left: auto; position: relative; display: flex; gap: 6px; align-items: center;
+  }
+  #bar .step span {
+    padding: 3px 9px; border-radius: 999px; font-size: 11px; color: var(--dim);
+    border: 1px solid transparent;
+  }
+  #bar .step span.on { color: var(--blue); border-color: rgba(122, 162, 247, 0.35); background: rgba(122, 162, 247, 0.08); }
+
+  #screen {
+    padding: 14px 16px; font-size: 12.6px; line-height: 20.5px;
+    white-space: pre-wrap; overflow-wrap: anywhere;
+    font-variant-ligatures: none;
+  }
+  .ln { min-height: 20.5px; }
+  .ln.hang { padding-left: 4ch; text-indent: -4ch; }
+  .p-dir { color: var(--blue); font-weight: 700; }
+  .p-sym { color: var(--magenta); }
+  .c-cmd { color: var(--green); }
+  .c-str { color: var(--yellow); }
+  .c-op  { color: var(--magenta); }
+  .c-arg { color: var(--fg); }
+  /* SGR colours used by the real output */
+  .b  { font-weight: 700; }
+  .f31 { color: var(--red); }
+  .f32 { color: var(--green); }
+  .f33 { color: var(--yellow); }
+  .f34 { color: var(--blue); }
+  .f35 { color: var(--magenta); }
+  .f36 { color: var(--cyan); }
+  .f37, .f39 { color: var(--fg); }
+  .f90 { color: var(--dim); }
+  .cur {
+    display: inline-block; width: 0.6em; height: 16px; vertical-align: -3px;
+    background: var(--fg); margin-left: 1px;
+  }
+  .cur.off { background: transparent; }
+</style>
+</head>
+<body>
+  <div id="card">
+    <div class="eyebrow">Language immersion · Serbian → English</div>
+    <h1>Install in <em>one command</em></h1>
+    <div class="cmds">
+      <span class="pill"><b>❯</b>make install</span>
+      <span>then</span>
+      <span class="pill"><b>❯</b>immersion doctor</span>
+    </div>
+    <div class="note">user-level · no root · offline</div>
+  </div>
+  <div id="win">
+    <div id="bar">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <div class="name" id="wtitle">~/language-immersion</div>
+      <div class="step" id="steps"><span>install</span><span>doctor</span><span>lookup</span></div>
+    </div>
+    <div id="screen"></div>
+  </div>
+  <script src="player.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+{
+ "english": "written",
+ "mode_hint": "single",
+ "lemma": "pisati",
+ "upos": "VERB",
+ "confidence": 1.0,
+ "low_conf": false,
+ "debug": {
+  "msd": "Vmp-sm",
+  "feats": {
+   "Gender": "Masc",
+   "Number": "Sing",
+   "Tense": "Past",
+   "VerbForm": "Part",
+   "Voice": "Act"
+  },
+  "lemma": "pisati",
+  "probs": [
+   [
+    "Vmp-sm",
+    1.0
+   ]
+  ],
+  "clause": [
+   "Juče",
+   "sam",
+   "pisao",
+   "pismo",
+   "prijatelju"
+  ],
+  "source": "lexicon",
+  "construction": "perfect",
+  "tags": [
+   [
+    "Juče",
+    "Rgp"
+   ],
+   [
+    "sam",
+    "Var1s"
+   ],
+   [
+    "pisao",
+    "Vmp-sm"
+   ],
+   [
+    "pismo",
+    "Ncnsa"
+   ],
+   [
+    "prijatelju",
+    "Ncmsd"
+   ],
+   [
+    ".",
+    "Z"
+   ]
+  ]
+ }
+}

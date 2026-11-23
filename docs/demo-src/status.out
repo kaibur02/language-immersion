@@ -1,0 +1,18 @@
+{
+ "version": "1.0.0",
+ "uptime_s": 2,
+ "lexicon": "2026-11-23T11:03:23",
+ "hold": false,
+ "clients": {
+  "browser": 1,
+  "overlay": 1,
+  "ctl": 1
+ },
+ "atspi": true,
+ "stats": {
+  "resolves": 0,
+  "desktop_shows": 0
+ },
+ "immersion": "on",
+ "hold_key": "ALT_L"
+}

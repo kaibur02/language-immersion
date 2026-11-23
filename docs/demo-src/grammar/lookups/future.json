@@ -1,0 +1,54 @@
+{
+ "english": "Will write",
+ "mode_hint": "multi",
+ "lemma": "pisati",
+ "upos": "VERB",
+ "confidence": 0.0,
+ "low_conf": false,
+ "debug": {
+  "msd": "Vmf1s",
+  "feats": {
+   "Mood": "Ind",
+   "Number": "Sing",
+   "Person": "1",
+   "Tense": "Fut",
+   "VerbForm": "Fin"
+  },
+  "lemma": "pisati",
+  "probs": [
+   [
+    "Agpfsay",
+    0.9999426797917473
+   ],
+   [
+    "Vmf1s",
+    5.732020825271884e-05
+   ]
+  ],
+  "clause": [
+   "Pisaću",
+   "ti",
+   "sutra"
+  ],
+  "source": "lexicon",
+  "construction": "synthetic-future",
+  "tags": [
+   [
+    "Pisaću",
+    "Vmf1s"
+   ],
+   [
+    "ti",
+    "Pd-mpn"
+   ],
+   [
+    "sutra",
+    "Rgp"
+   ],
+   [
+    ".",
+    "Z"
+   ]
+  ]
+ }
+}

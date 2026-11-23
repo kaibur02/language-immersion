@@ -1,0 +1,14 @@
+# Regenerates Serbian Latin catalogs for programs that only ship Cyrillic Serbian.
+# Installed by language-immersion (packaging/system/install-latin-catalogs.sh).
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Operation = Remove
+Type = Path
+Target = usr/share/locale/sr/LC_MESSAGES/*.mo
+Target = usr/share/locale/sr@latin/LC_MESSAGES/*.mo
+
+[Action]
+Description = Updating Serbian Latin catalogs (language-immersion)...
+When = PostTransaction
+Exec = /usr/local/lib/language-immersion/latinize_mo.py generate

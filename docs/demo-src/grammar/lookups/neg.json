@@ -1,0 +1,49 @@
+{
+ "english": "isn't",
+ "mode_hint": "single",
+ "lemma": "biti",
+ "upos": "AUX",
+ "confidence": 1.0,
+ "low_conf": false,
+ "debug": {
+  "msd": "Var3s",
+  "feats": {
+   "Mood": "Ind",
+   "Number": "Sing",
+   "Person": "3",
+   "Tense": "Pres",
+   "VerbForm": "Fin"
+  },
+  "lemma": "biti",
+  "probs": [
+   [
+    "Var3s",
+    1.0
+   ]
+  ],
+  "clause": [
+   "On",
+   "nije",
+   "ovde"
+  ],
+  "construction": "copula",
+  "tags": [
+   [
+    "On",
+    "Pp3msn"
+   ],
+   [
+    "nije",
+    "Var3s"
+   ],
+   [
+    "ovde",
+    "Rgp"
+   ],
+   [
+    ".",
+    "Z"
+   ]
+  ]
+ }
+}

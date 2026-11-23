@@ -1,0 +1,54 @@
+{
+ "english": "houses",
+ "mode_hint": "single",
+ "lemma": "kuća",
+ "upos": "NOUN",
+ "confidence": 1.0,
+ "low_conf": false,
+ "debug": {
+  "msd": "Ncfpn",
+  "feats": {
+   "Case": "Nom",
+   "Gender": "Fem",
+   "Number": "Plur"
+  },
+  "lemma": "kuća",
+  "probs": [
+   [
+    "Ncfpn",
+    0.9996042070569894
+   ],
+   [
+    "Ncfsg",
+    0.0003934345344507992
+   ],
+   [
+    "Ncfpa",
+    1.546995537040817e-06
+   ],
+   [
+    "Ncfpv",
+    6.200313031130928e-07
+   ]
+  ],
+  "clause": [
+   "Vidim",
+   "kuće"
+  ],
+  "source": "lexicon",
+  "tags": [
+   [
+    "Vidim",
+    "Vmr1s"
+   ],
+   [
+    "kuće",
+    "Ncfpn"
+   ],
+   [
+    ".",
+    "Z"
+   ]
+  ]
+ }
+}

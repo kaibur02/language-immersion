@@ -1,0 +1,16 @@
+{
+  "name": "language-immersion-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/run.mjs",
+    "sign:firefox": "web-ext sign --channel=unlisted --source-dir dist/firefox --artifacts-dir dist/signed"
+  },
+  "devDependencies": {
+    "playwright-core": "1.58.0",
+    "puppeteer-core": "^24.40.0",
+    "web-ext": "10.8.0"
+  }
+}

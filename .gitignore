@@ -1,0 +1,13 @@
+.buildvenv/
+data/sources/
+data/generated/
+extension/node_modules/
+extension/dist/
+extension/keys/chromium.pem
+extension/tests/out*/
+__pycache__/
+extension/tests/out-firefox/
+docs/demo-src/frames/
+docs/demo-src/check/
+docs/demo-src/review-*
+*.tmp

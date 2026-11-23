@@ -1,0 +1,66 @@
+{
+ "english": "bigger",
+ "mode_hint": "single",
+ "lemma": "velik",
+ "upos": "ADJ",
+ "confidence": 1.0,
+ "low_conf": false,
+ "debug": {
+  "msd": "Agcmsny",
+  "feats": {
+   "Case": "Nom",
+   "Definite": "Def",
+   "Degree": "Cmp",
+   "Gender": "Masc",
+   "Number": "Sing"
+  },
+  "lemma": "velik",
+  "probs": [
+   [
+    "Agcmsny",
+    0.9999999813667048
+   ],
+   [
+    "Agcmpvy",
+    9.31443938669849e-09
+   ],
+   [
+    "Agcmsvy",
+    9.31443938669849e-09
+   ],
+   [
+    "Agcmpny",
+    3.076280069174462e-12
+   ]
+  ],
+  "clause": [
+   "Ovaj",
+   "grad",
+   "je",
+   "veći"
+  ],
+  "source": "curated",
+  "tags": [
+   [
+    "Ovaj",
+    "Pd-msn"
+   ],
+   [
+    "grad",
+    "Ncmsn"
+   ],
+   [
+    "je",
+    "Var3s"
+   ],
+   [
+    "veći",
+    "Agcmsny"
+   ],
+   [
+    ".",
+    "Z"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,564 @@
+# Curated glosses. Columns: lemma	upos	feats_pattern	english	flags
+# upos "*" = any. feats_pattern "*" = any, else UD features that must all be present.
+# Rows for the same lemma are tried top to bottom; first match wins.
+# Auxiliaries (biti, hteti) and constructions are handled in immersion/grammar.py.
+# flags: fixed = never inflect; uncountable; plural_only
+# --- personal pronouns ---
+ja	PRON	Case=Nom	I	fixed
+ja	PRON	*	me	fixed
+ti	PRON	Case=Nom	you	fixed
+ti	PRON	Case=Voc	you	fixed
+ti	PRON	*	you	fixed
+on	PRON	Case=Nom|Gender=Masc	he	fixed
+on	PRON	Case=Nom|Gender=Fem	she	fixed
+on	PRON	Case=Nom|Gender=Neut	it	fixed
+on	PRON	Gender=Fem	her	fixed
+on	PRON	Gender=Neut	it	fixed
+on	PRON	*	him	fixed
+mi	PRON	Case=Nom	we	fixed
+mi	PRON	*	us	fixed
+vi	PRON	*	you	fixed
+oni	PRON	Case=Nom	they	fixed
+oni	PRON	*	them	fixed
+sebe	PRON	*	oneself	fixed
+# --- possessives ---
+moj	*	*	my	fixed
+tvoj	*	*	your	fixed
+njegov	*	*	his	fixed
+njen	*	*	her	fixed
+njezin	*	*	her	fixed
+njihov	*	*	their	fixed
+naš	*	*	our	fixed
+vaš	*	*	your	fixed
+svoj	*	*	own	fixed
+čiji	*	*	whose	fixed
+# --- demonstratives / determiners ---
+ovaj	*	Number=Plur	these	fixed
+ovaj	*	*	this	fixed
+taj	*	Number=Plur	those	fixed
+taj	*	*	that	fixed
+onaj	*	Number=Plur	those	fixed
+onaj	*	*	that	fixed
+koji	*	*	which	fixed
+kakav	*	*	what kind	fixed
+kolik	*	*	how big	fixed
+svaki	*	*	every	fixed
+sav	*	Number=Plur	all	fixed
+sav	*	*	whole	fixed
+neki	*	Number=Plur	some	fixed
+neki	*	*	some	fixed
+nijedan	*	*	no	fixed
+nikakav	*	*	no	fixed
+isti	*	*	same	fixed
+drugi	ADJ	*	other	fixed
+takav	*	*	such	fixed
+ovakav	*	*	like this	fixed
+onakav	*	*	like that	fixed
+mnogi	*	*	many	fixed
+# --- pronouns (indefinite / interrogative) ---
+što	PRON	*	what	fixed
+šta	PRON	*	what	fixed
+ko	PRON	*	who	fixed
+neko	PRON	*	someone	fixed
+niko	PRON	*	nobody	fixed
+nešto	PRON	*	something	fixed
+ništa	*	*	nothing	fixed
+svako	PRON	*	everyone	fixed
+sve	PART	*	all	fixed
+išta	PRON	*	anything	fixed
+iko	PRON	*	anyone	fixed
+# --- conjunctions ---
+i	CCONJ	*	and	fixed
+i	PART	*	also	fixed
+a	CCONJ	*	and	fixed
+ali	CCONJ	*	but	fixed
+ili	CCONJ	*	or	fixed
+ni	*	*	nor	fixed
+niti	*	*	nor	fixed
+pa	*	*	so	fixed
+te	CCONJ	*	and	fixed
+nego	*	*	than	fixed
+već	CCONJ	*	but	fixed
+da	SCONJ	*	that	fixed
+da	PART	*	yes	fixed
+što	SCONJ	*	that	fixed
+jer	*	*	because	fixed
+ako	*	*	if	fixed
+dok	*	*	while	fixed
+kad	SCONJ	*	when	fixed
+kada	SCONJ	*	when	fixed
+kao	*	*	like	fixed
+kako	SCONJ	*	how	fixed
+iako	*	*	although	fixed
+mada	*	*	although	fixed
+čim	*	*	as soon as	fixed
+pošto	*	*	since	fixed
+ukoliko	*	*	if	fixed
+osim	SCONJ	*	except	fixed
+# --- adverbs (question words etc.) ---
+kako	ADV	*	how	fixed
+gde	*	*	where	fixed
+gdje	*	*	where	fixed
+kad	ADV	*	when	fixed
+kada	ADV	*	when	fixed
+zašto	*	*	why	fixed
+koliko	*	*	how much	fixed
+ovde	*	*	here	fixed
+ovdje	*	*	here	fixed
+tu	*	*	there	fixed
+tamo	*	*	there	fixed
+sada	*	*	now	fixed
+sad	*	*	now	fixed
+onda	*	*	then	fixed
+tada	*	*	then	fixed
+uvek	*	*	always	fixed
+uvijek	*	*	always	fixed
+nikad	*	*	never	fixed
+nikada	*	*	never	fixed
+ponekad	*	*	sometimes	fixed
+često	ADV	*	often	fixed
+danas	*	*	today	fixed
+juče	*	*	yesterday	fixed
+jučer	*	*	yesterday	fixed
+sutra	*	*	tomorrow	fixed
+prekosutra	*	*	day after tomorrow	fixed
+prekjuče	*	*	day before yesterday	fixed
+veoma	*	*	very	fixed
+vrlo	*	*	very	fixed
+jako	ADV	*	very	fixed
+mnogo	*	Degree=Cmp	more	fixed
+mnogo	*	Degree=Sup	most	fixed
+mnogo	*	*	a lot	fixed
+malo	ADV	Degree=Cmp	less	fixed
+malo	ADV	Degree=Sup	least	fixed
+malo	ADV	*	a little	fixed
+više	*	*	more	fixed
+manje	ADV	*	less	fixed
+dosta	*	*	enough	fixed
+previše	*	*	too much	fixed
+takođe	*	*	also	fixed
+također	*	*	also	fixed
+tako	*	*	so	fixed
+zato	*	*	therefore	fixed
+inače	*	*	otherwise	fixed
+zajedno	*	*	together	fixed
+odmah	*	*	immediately	fixed
+opet	*	*	again	fixed
+ponovo	*	*	again	fixed
+možda	*	*	maybe	fixed
+naravno	*	*	of course	fixed
+svakako	*	*	certainly	fixed
+upravo	*	*	just	fixed
+skoro	*	*	almost	fixed
+gotovo	ADV	*	almost	fixed
+bar	ADV	*	at least	fixed
+barem	*	*	at least	fixed
+# --- particles ---
+ne	PART	*	not	fixed
+li	PART	*	?	fixed
+zar	*	*	really	fixed
+baš	*	*	just	fixed
+ipak	*	*	still	fixed
+već	ADV	*	already	fixed
+još	*	*	still	fixed
+samo	ADV	*	only	fixed
+čak	*	*	even	fixed
+evo	*	*	here	fixed
+eto	*	*	there	fixed
+to	PART	*	that	fixed
+hajde	*	*	come on	fixed
+neka	PART	*	let	fixed
+da	INTJ	*	yes	fixed
+ne	INTJ	*	no	fixed
+# --- prepositions ---
+u	ADP	*	in	fixed
+na	ADP	*	on	fixed
+od	ADP	*	from	fixed
+do	ADP	*	to	fixed
+za	ADP	*	for	fixed
+sa	ADP	Case=Gen	from	fixed
+sa	ADP	*	with	fixed
+iz	ADP	*	from	fixed
+po	ADP	*	by	fixed
+pri	ADP	*	at	fixed
+o	ADP	*	about	fixed
+k	ADP	*	toward	fixed
+ka	ADP	*	toward	fixed
+kod	ADP	*	at	fixed
+prema	ADP	*	toward	fixed
+kroz	ADP	*	through	fixed
+preko	ADP	*	over	fixed
+pod	ADP	*	under	fixed
+nad	ADP	*	above	fixed
+ispod	ADP	*	below	fixed
+iznad	ADP	*	above	fixed
+pre	ADP	*	before	fixed
+prije	ADP	*	before	fixed
+posle	ADP	*	after	fixed
+poslije	ADP	*	after	fixed
+bez	ADP	*	without	fixed
+između	ADP	*	between	fixed
+među	ADP	*	among	fixed
+oko	ADP	*	around	fixed
+pored	ADP	*	beside	fixed
+pred	ADP	*	in front of	fixed
+ispred	ADP	*	in front of	fixed
+iza	ADP	*	behind	fixed
+protiv	ADP	*	against	fixed
+tokom	ADP	*	during	fixed
+zbog	ADP	*	because of	fixed
+osim	ADP	*	except	fixed
+umesto	ADP	*	instead of	fixed
+umjesto	ADP	*	instead of	fixed
+prema	ADP	*	toward	fixed
+duž	ADP	*	along	fixed
+van	ADP	*	outside	fixed
+izvan	ADP	*	outside	fixed
+blizu	ADP	*	near	fixed
+uz	ADP	*	with	fixed
+niz	ADP	*	down	fixed
+radi	ADP	*	for the sake of	fixed
+putem	ADP	*	via	fixed
+# --- numerals ---
+jedan	NUM	*	one	fixed
+dva	NUM	*	two	fixed
+tri	NUM	*	three	fixed
+četiri	NUM	*	four	fixed
+pet	NUM	*	five	fixed
+šest	NUM	*	six	fixed
+sedam	NUM	*	seven	fixed
+osam	NUM	*	eight	fixed
+devet	NUM	*	nine	fixed
+deset	NUM	*	ten	fixed
+jedanaest	NUM	*	eleven	fixed
+dvanaest	NUM	*	twelve	fixed
+trinaest	NUM	*	thirteen	fixed
+četrnaest	NUM	*	fourteen	fixed
+petnaest	NUM	*	fifteen	fixed
+šesnaest	NUM	*	sixteen	fixed
+sedamnaest	NUM	*	seventeen	fixed
+osamnaest	NUM	*	eighteen	fixed
+devetnaest	NUM	*	nineteen	fixed
+dvadeset	NUM	*	twenty	fixed
+trideset	NUM	*	thirty	fixed
+četrdeset	NUM	*	forty	fixed
+pedeset	NUM	*	fifty	fixed
+šezdeset	NUM	*	sixty	fixed
+sedamdeset	NUM	*	seventy	fixed
+osamdeset	NUM	*	eighty	fixed
+devedeset	NUM	*	ninety	fixed
+sto	NUM	*	hundred	fixed
+stotina	*	*	hundred	fixed
+dvesta	NUM	*	two hundred	fixed
+tristo	NUM	*	three hundred	fixed
+hiljada	*	*	thousand	fixed
+tisuća	*	*	thousand	fixed
+milion	*	Number=Plur	millions	fixed
+milion	*	*	million	fixed
+milijarda	*	Number=Plur	billions	fixed
+milijarda	*	*	billion	fixed
+oba	*	*	both	fixed
+obe	*	*	both	fixed
+prvi	ADJ	*	first	fixed
+drugi	ADJ	*	second	fixed
+treći	ADJ	*	third	fixed
+četvrti	ADJ	*	fourth	fixed
+peti	ADJ	*	fifth	fixed
+šesti	ADJ	*	sixth	fixed
+sedmi	ADJ	*	seventh	fixed
+osmi	ADJ	*	eighth	fixed
+deveti	ADJ	*	ninth	fixed
+deseti	ADJ	*	tenth	fixed
+poslednji	ADJ	*	last	fixed
+posljednji	ADJ	*	last	fixed
+# --- frequent content words whose first Wiktionary sense is a poor default ---
+sam	ADJ	*	alone	fixed
+imati	VERB	*	have
+moći	VERB	*	can
+morati	VERB	*	must
+trebati	VERB	*	need
+hteti	VERB	*	want
+želeti	VERB	*	want
+reći	VERB	*	say
+kazati	VERB	*	say
+govoriti	VERB	*	speak
+znati	VERB	*	know
+videti	VERB	*	see
+doći	VERB	*	come
+ići	VERB	*	go
+otići	VERB	*	leave
+dati	VERB	*	give
+uzeti	VERB	*	take
+raditi	VERB	*	work
+učiniti	VERB	*	do
+činiti	VERB	*	do
+postati	VERB	*	become
+ostati	VERB	*	stay
+misliti	VERB	*	think
+dobiti	VERB	*	get
+staviti	VERB	*	put
+naći	VERB	*	find
+pitati	VERB	*	ask
+živeti	VERB	*	live
+voleti	VERB	*	love
+čekati	VERB	*	wait
+put	NOUN	*	way
+godina	NOUN	*	year
+dan	NOUN	*	day
+vreme	NOUN	*	time
+čovek	NOUN	Number=Plur	people	fixed
+čovek	NOUN	*	man
+ljudi	NOUN	*	people	fixed
+dete	NOUN	Number=Plur	children	fixed
+deca	NOUN	*	children	fixed
+dete	NOUN	*	child
+stvar	NOUN	*	thing
+reč	NOUN	*	word
+deo	NOUN	*	part
+mesto	NOUN	*	place
+svet	NOUN	*	world
+grad	NOUN	*	city
+zemlja	NOUN	*	country
+novac	NOUN	*	money	uncountable
+pare	NOUN	*	money	fixed
+posao	NOUN	*	job
+velik	ADJ	*	big
+veliki	ADJ	*	big
+mali	ADJ	*	small
+dobar	ADJ	*	good
+loš	ADJ	*	bad
+nov	ADJ	*	new
+star	ADJ	*	old
+lep	ADJ	*	beautiful
+dug	ADJ	*	long
+kratak	ADJ	*	short
+važan	ADJ	*	important
+dobro	ADV	*	well
+loše	ADV	*	badly
+lepo	ADV	*	nicely
+hvala	*	*	thanks	fixed
+molim	FORM	*	please	fixed
+izvini	FORM	*	sorry	fixed
+izvinite	FORM	*	sorry	fixed
+zdravo	*	*	hello	fixed
+ćao	*	*	bye	fixed
+# --- frequent lemmas missing from the sources ---
+cel	ADJ	*	whole
+voliti	VERB	*	love
+naredan	ADJ	*	next	fixed
+projekat	NOUN	*	project
+prilikom	ADP	*	during	fixed
+sopstven	ADJ	*	own	fixed
+obezbediti	VERB	*	provide
+obezbeđivati	VERB	*	provide
+par	ADV	*	a few	fixed
+zahvaljivati	ADV	*	thanks to	fixed
+uključivati	ADV	*	including	fixed
+imati	ADV	*	having	fixed
+govoriti	ADV	*	speaking	fixed
+koristiti	ADV	*	using	fixed
+krajem	ADP	*	at the end of	fixed
+početkom	ADP	*	at the start of	fixed
+nakon	*	*	after	fixed
+konkurs	NOUN	*	competition
+protekao	ADJ	*	past	fixed
+saradnik	NOUN	*	associate
+upravan	ADJ	*	direct
+osnov	NOUN	*	basis
+spoljni	ADJ	*	foreign	fixed
+pominjati	VERB	*	mention
+pomenuti	VERB	*	mention
+pomenuti	ADJ	*	mentioned	fixed
+svega	ADV	*	only	fixed
+izvršan	ADJ	*	executive	fixed
+kriterijum	NOUN	*	criterion
+budući	SCONJ	*	since	fixed
+budući	ADJ	*	future	fixed
+književan	ADJ	*	literary	fixed
+pomisliti	VERB	*	think
+digitalan	ADJ	*	digital	fixed
+završan	ADJ	*	final	fixed
+sem	*	*	except	fixed
+odrastao	ADJ	*	adult	fixed
+komunalan	ADJ	*	municipal	fixed
+kadar	NOUN	*	staff
+neverovatan	ADJ	*	incredible
+saznanje	NOUN	*	finding
+novčan	ADJ	*	monetary	fixed
+civilan	ADJ	*	civilian	fixed
+početan	ADJ	*	initial	fixed
+prosek	NOUN	*	average
+proseka	NOUN	*	average
+detaljno	ADV	*	in detail	fixed
+obavezno	ADV	*	necessarily	fixed
+preduzeti	VERB	*	undertake
+prihvatati	VERB	*	accept
+insistirati	VERB	*	insist
+obeležiti	VERB	*	mark
+inostran	ADJ	*	foreign	fixed
+letnji	ADJ	*	summer	fixed
+fiskalan	ADJ	*	fiscal	fixed
+grafički	ADJ	*	graphic	fixed
+preduzetnik	NOUN	*	entrepreneur
+reditelj	NOUN	*	director
+informacioni	ADJ	*	information	fixed
+poluvreme	NOUN	*	half-time
+prodavac	NOUN	*	seller
+angažovati	VERB	*	hire
+klinički	ADJ	*	clinical	fixed
+dugogodišnji	ADJ	*	long-time	fixed
+pritom	ADV	*	meanwhile	fixed
+sagovornik	NOUN	*	interlocutor
+nastavni	ADJ	*	teaching	fixed
+konstatovati	VERB	*	state
+direktorka	NOUN	*	director
+prelep	ADJ	*	gorgeous
+pozorišni	ADJ	*	theatre	fixed
+pokazatelj	NOUN	*	indicator
+likovni	ADJ	*	visual	fixed
+unaprediti	VERB	*	improve
+vođstvo	NOUN	*	leadership
+letiti	VERB	*	fly
+sportista	NOUN	*	athlete
+uredba	NOUN	*	regulation
+dodela	NOUN	*	award
+zasnivati	VERB	*	base
+karakterističan	ADJ	*	characteristic
+predsednički	ADJ	*	presidential	fixed
+bezbednosan	ADJ	*	security	fixed
+metod	NOUN	*	method
+svojevrstan	ADJ	*	unique	fixed
+saznavati	VERB	*	learn
+prateći	ADJ	*	accompanying	fixed
+organizacioni	ADJ	*	organizational	fixed
+vizuelan	ADJ	*	visual	fixed
+mališan	NOUN	*	kid
+mentalan	ADJ	*	mental	fixed
+uplata	NOUN	*	payment
+unos	NOUN	*	input
+naneti	VERB	*	inflict
+omladinski	ADJ	*	youth	fixed
+ministarka	NOUN	*	minister
+registrovati	VERB	*	register
+neverovatno	ADV	*	incredibly	fixed
+teorijski	ADJ	*	theoretical	fixed
+istoričar	NOUN	*	historian
+ustvari	ADV	*	actually	fixed
+podsticaj	NOUN	*	incentive
+muzičar	NOUN	*	musician
+šampionat	NOUN	*	championship
+generalno	ADV	*	generally	fixed
+nedeljno	ADV	*	weekly	fixed
+nedovoljno	ADV	*	insufficiently	fixed
+računarski	ADJ	*	computer	fixed
+prvobitan	ADJ	*	original	fixed
+ubediti	VERB	*	convince
+pravilno	ADV	*	properly	fixed
+obilazak	NOUN	*	tour
+snositi	VERB	*	bear
+nesrećan	ADJ	*	unhappy
+informisati	VERB	*	inform
+privredan	ADJ	*	economic	fixed
+prevazići	VERB	*	overcome
+ubedljiv	ADJ	*	convincing
+pohađati	VERB	*	attend
+korisnički	ADJ	*	user	fixed
+virtuelan	ADJ	*	virtual	fixed
+taster	NOUN	*	key
+poenta	NOUN	*	point
+naplatiti	VERB	*	charge
+porediti	VERB	*	compare
+uplatiti	VERB	*	pay
+uveliko	ADV	*	largely	fixed
+volonter	NOUN	*	volunteer
+upravnik	NOUN	*	manager
+izmeniti	VERB	*	change
+opredeljenje	NOUN	*	commitment
+tablet	NOUN	*	tablet
+duplo	ADV	*	double	fixed
+kapiten	NOUN	*	captain
+otuda	ADV	*	hence	fixed
+web	*	*	web	fixed
+e-mail	NOUN	*	email
+set	NOUN	*	set
+server	NOUN	*	server
+procesor	NOUN	*	processor
+format	NOUN	*	format
+start	NOUN	*	start
+modul	NOUN	*	module
+kabl	NOUN	*	cable
+master	NOUN	*	master
+panel	NOUN	*	panel
+fan	NOUN	*	fan
+spot	NOUN	*	commercial
+vitamin	NOUN	*	vitamin
+protein	NOUN	*	protein
+fejsbuk	NOUN	*	Facebook	fixed
+komentarisati	VERB	*	comment
+promovisati	VERB	*	promote
+performansa	NOUN	*	performance
+crno-bel	ADJ	*	black-and-white	fixed
+vest	NOUN	*	news	uncountable
+
+# --- frequency review (2026-11-23): first Wiktionary sense is not the everyday meaning ---
+nemati	VERB	*	not have	fixed
+srpski	ADJ	*	Serbian	fixed
+američki	ADJ	*	American	fixed
+evropski	ADJ	*	European	fixed
+ruski	ADJ	*	Russian	fixed
+beogradski	ADJ	*	Belgrade	fixed
+ljudski	ADJ	*	human	fixed
+svetski	ADJ	*	world	fixed
+životan	ADJ	*	life	fixed
+srednji	ADJ	*	middle	fixed
+ličan	ADJ	*	personal	fixed
+stran	ADJ	*	foreign	fixed
+pismo	NOUN	*	letter
+predsednik	NOUN	*	president
+mesec	NOUN	*	month
+podatak	NOUN	*	data	fixed
+opština	NOUN	*	municipality
+sud	NOUN	*	court
+igra	NOUN	*	game
+nedelja	NOUN	*	week
+sat	NOUN	*	hour
+stav	NOUN	*	position
+usluga	NOUN	*	service
+mreža	NOUN	*	network
+račun	NOUN	*	bill
+automobil	NOUN	*	car
+izvor	NOUN	*	source
+predmet	NOUN	*	subject
+gospodin	NOUN	*	Mr	fixed
+uprava	NOUN	*	administration	uncountable
+para	NOUN	*	money	fixed
+poslanik	NOUN	*	MP
+vid	NOUN	*	form
+telefon	NOUN	*	phone
+razgovor	NOUN	*	conversation
+stan	NOUN	*	apartment
+muškarac	NOUN	*	man
+praksa	NOUN	*	practice
+naziv	NOUN	*	name
+partija	NOUN	*	party
+sporazum	NOUN	*	agreement
+utakmica	NOUN	*	match
+čas	NOUN	*	hour
+smatrati	VERB	*	consider
+verovati	VERB	*	believe
+pričati	VERB	*	talk
+stajati	VERB	*	stand
+krenuti	VERB	*	set off
+navoditi	VERB	*	state
+navesti	VERB	*	cite
+ticati	VERB	*	concern
+odnositi	VERB	*	relate
+nalaziti	VERB	*	find
+bilo	PART	*	any	fixed
+god	PART	*	ever	fixed
+teško	ADV	*	hard	fixed
+posebno	ADV	*	especially	fixed
+nekoliko	*	*	several	fixed
+prvo	ADV	*	first	fixed
+daleko	ADV	*	far	fixed
+odsto	*	*	percent	fixed
