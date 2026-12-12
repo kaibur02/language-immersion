@@ -13,6 +13,13 @@ Built for <a href="https://omarchy.org">Omarchy</a> (Arch + Hyprland). Fully off
 <p align="center"><sub>Real recording: every English word above was drawn by the extension and the local daemon — nothing is typed into the page.
 <a href="docs/media/browser-demo.mp4">MP4 version</a></sub></p>
 
+<p align="center">
+<img src="https://img.shields.io/badge/license-MIT%20(code)-green" alt="License: MIT for the code">
+<img src="https://img.shields.io/badge/platform-Omarchy%20%2F%20Hyprland-1793d1" alt="Platform: Omarchy and Hyprland">
+<img src="https://img.shields.io/badge/browsers-Firefox%20%C2%B7%20Chromium-ff7139" alt="Browsers: Firefox and Chromium">
+<img src="https://img.shields.io/badge/privacy-100%25%20offline-2ea44f" alt="Privacy: fully offline">
+</p>
+
 ---
 
 ## What it does
@@ -32,6 +39,21 @@ Built for <a href="https://omarchy.org">Omarchy</a> (Arch + Hyprland). Fully off
 |---|---|
 | <img src="docs/media/browser-before.png" width="430" alt="Serbian article"> | <img src="docs/media/browser-after.png" width="430" alt="Same article with 'louder' shown in place over 'glasniji'"> |
 
+## Why it matters
+
+The best way to learn a language is to live in it, but full immersion is exhausting: one unknown word and you are
+out of the article and into a dictionary tab. This keeps you in. Your browser, your file manager and your apps
+can all be in Serbian, and help is one key away, exactly where your eyes already are, without breaking the page
+or the flow. It is built for people learning Serbian for family, heritage, travel or love, a language that
+mainstream learning apps serve poorly, especially in Latin script.
+
+## Why open source
+
+It is built on open linguistic work: the srLex lexicon, the UD Serbian-SET treebank, Apertium and Wiktionary.
+Giving back in the same spirit is only fair. It also runs on everything you read, so you should be able to check
+that no text ever leaves your machine. And the hard parts here, grammar-aware lookup and drawing over arbitrary
+desktop text, are reusable well beyond one language pair.
+
 ## It reads the sentence, not just the word
 
 <p align="center"><img src="docs/media/grammar.png" width="880" alt="Examples: kuće to houses, sam pisao to have written, pisaću to will write, veći to bigger, najlepša to most beautiful, nije to isn't, Cyrillic input, names left alone"></p>
@@ -50,7 +72,7 @@ plain dictionary form is shown instead of a guess. Personal names, numbers and u
 <p align="center"><img src="docs/media/install.gif" width="880" alt="Terminal: make install, immersion doctor, immersion lookup"></p>
 
 ```bash
-git clone <this repo> language-immersion && cd language-immersion
+git clone https://github.com/kaibur02/language-immersion && cd language-immersion
 gh release download data -D data/generated     # the compiled lexicon + tagger (or build them, see below)
 make install                                   # user-level only: ~/.local, two user services, a Hyprland module
 immersion doctor                               # checks every part and prints the fix for anything missing
@@ -153,8 +175,19 @@ The demos are reproducible from `docs/demo-src/` and `extension/tests/demo-*.mjs
 
 Uninstall: `make uninstall` (keeps your config).
 
+## What's next
+
+- **An OCR provider** for text that has no accessibility layer: terminals, canvas-drawn pages and games.
+- **A native-speaker review** of the hand-checked gloss table (`data/curated/core.tsv`). Corrections from Serbian
+  speakers are very welcome.
+- **Under consideration: other language pairs.** The pipeline is built around Serbian today; generalising the
+  lexicon and tagger build would open it to other languages with open lexicons.
+
+This project is actively maintained and regularly updated. Issues and pull requests are welcome, especially
+from Serbian speakers.
+
 ## Licences
 
-Code: MIT or Apache-2.0. The compiled data is GPL-3.0, because it includes Apertium data; the other sources are
+Code: [MIT](LICENSE). The compiled data is GPL-3.0, because it includes Apertium data; the other sources are
 CC BY-SA 4.0. See [data/licenses/ATTRIBUTION.md](data/licenses/ATTRIBUTION.md).
 The curated table has not yet been reviewed by a native Serbian speaker.
